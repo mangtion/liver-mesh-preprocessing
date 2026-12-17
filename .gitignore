@@ -1,0 +1,7 @@
+.ipynb_checkpoints/
+*.ply
+*.npy
+*.npz
+*.pth
+*.dcm
+*.nii*
